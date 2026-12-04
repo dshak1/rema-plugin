@@ -40,7 +40,7 @@ Rema itself talks to askrema.com for the sign-in only:
 - Signed in, Rema sends your sign-in token about once a day to check that it is still good. On the waitlist, it asks
   about once a day whether your access has opened.
 
-In a project with docs and no store, the hook has Claude ask you once whether to index that project. Nothing is indexed
+In a project with docs and no store, Rema's prompt hook has Claude ask you once whether to index that project. Nothing is indexed
 until you say yes.
 
 On this machine, in `~/.rema`, Rema keeps your email and sign-in token, the time, folder and result of the hook's last
@@ -50,9 +50,8 @@ your prompt and never a passage. See https://askrema.com/privacy.
 ## Troubleshooting
 
 - Nothing happens: run `~/.rema/bin/askrema doctor`. It is read-only and names the fix.
-- The `rema` server shows as failed in `/mcp`: Rema is missing or older than its server. Install it again from
-  https://askrema.com/install.
+- The skill says Rema is not installed: install it from https://askrema.com/install.
 - The skill is listed twice: your Rema install added its own copy. They say the same.
-- `askrema off` turns the prompt hook off, the plugin's included.
+- `askrema off` turns Rema's prompt hook off; the skill still answers when you ask.
 
 Help: support@askrema.com
