@@ -24,17 +24,14 @@ In Claude Code:
 
 ## What it runs
 
-- **Skill** `rema`: tells Claude how to ask Rema, cite what comes back, and say when the team's sources do not cover it.
-- **MCP server** `rema`: `scripts/mcp.sh` starts the server your Rema install carries (`~/.rema/bin/rema mcp`) on this
-  machine, over stdio. Its tools `ask`, `search` and `why` only read. They need your sign-in, and read only stores that
-  were built or accepted on this machine.
-- **Prompt hook**: `scripts/prompt.sh` runs `~/.rema/bin/rema-hook` on each prompt. It looks up your prompt in those
-  stores, on this machine, and adds the passages that bear on it. It never blocks a prompt. If your Rema install already
-  added its own hook to Claude Code, the plugin's does nothing, so a prompt gets one set of passages.
+One skill, `rema`. It tells Claude how to ask your Rema install (`~/.rema/bin/rema`, run with Claude Code's own shell
+tool, so you see and approve each command), how to cite what comes back, and how to say when the team's sources do
+not cover a question. The plugin itself has no hooks, no MCP server and no scripts. Your Rema install adds its own
+prompt hook and MCP server to Claude Code; this plugin works with or without them.
 
 ## What it sends
 
-Answering sends nothing: the hook, the MCP server and the lookup work on this machine. The passages become part of your
+Answering sends nothing: the lookup works on this machine. The passages become part of your
 conversation with Claude.
 
 Rema itself talks to askrema.com for the sign-in only:

@@ -1,8 +1,0 @@
-{
-  "description": "Adds the team's passages to a prompt that asks Rema or clearly bears on them. Steps aside when the Rema install already registered its own prompt hook.",
-  "hooks": {
-    "UserPromptSubmit": [
-      { "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/prompt.sh\"", "timeout": 20 }] }
-    ]
-  }
-}

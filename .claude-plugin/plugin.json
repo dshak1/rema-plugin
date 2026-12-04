@@ -1,7 +1,7 @@
 {
   "name": "rema",
   "displayName": "Rema",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Answers from what your team already wrote (issues, review threads, docs, notes), each passage with its source. The stores stay on your machine.",
   "author": {
     "name": "Rema",
@@ -20,10 +20,5 @@
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://askrema.com/docs",
   "privacyPolicyUrl": "https://askrema.com/privacy",
-  "termsOfServiceUrl": "https://askrema.com/terms",
-  "network": {
-    "hosts": [
-      "askrema.com"
-    ]
-  }
+  "termsOfServiceUrl": "https://askrema.com/terms"
 }
