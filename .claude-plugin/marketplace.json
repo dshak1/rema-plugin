@@ -1,0 +1,12 @@
+{
+  "name": "rema-plugin",
+  "owner": { "name": "Rema", "email": "support@askrema.com" },
+  "metadata": { "description": "Rema for Claude Code: what your team already wrote, cited." },
+  "plugins": [
+    {
+      "name": "rema",
+      "source": "./",
+      "description": "What your team already wrote, cited, inside Claude Code"
+    }
+  ]
+}
