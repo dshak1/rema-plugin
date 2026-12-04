@@ -20,5 +20,7 @@
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://askrema.com/docs",
   "privacyPolicyUrl": "https://askrema.com/privacy",
-  "termsOfServiceUrl": "https://askrema.com/terms"
+  "termsOfServiceUrl": "https://askrema.com/terms",
+  "repository": "https://github.com/dshak1/rema-plugin",
+  "supportUrl": "https://askrema.com/terms"
 }
