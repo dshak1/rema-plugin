@@ -26,8 +26,7 @@ In Claude Code:
 
 One skill, `rema`. It tells Claude how to ask your Rema install (`~/.rema/bin/rema`, run with Claude Code's own shell
 tool, so you see and approve each command), how to cite what comes back, and how to say when the team's sources do
-not cover a question. The plugin itself has no hooks, no MCP server and no scripts. Your Rema install adds its own
-prompt hook and MCP server to Claude Code; this plugin works with or without them.
+not cover a question. The plugin itself has no hooks and no scripts.
 
 ## What it sends
 
