@@ -1,7 +1,6 @@
 {
   "name": "rema",
-  "displayName": "Rema",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Answers from what your team already wrote (issues, review threads, docs, notes), each passage with its source. The stores stay on your machine.",
   "author": {
     "name": "Rema",
@@ -17,10 +16,5 @@
     "decisions",
     "local"
   ],
-  "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://askrema.com/docs",
-  "privacyPolicyUrl": "https://askrema.com/privacy",
-  "termsOfServiceUrl": "https://askrema.com/terms",
-  "repository": "https://github.com/dshak1/rema-plugin",
-  "supportUrl": "https://askrema.com/terms"
+  "repository": "https://github.com/dshak1/rema-plugin"
 }

@@ -14,9 +14,7 @@ https://askrema.com/install, and stop. Do not install it yourself.
 ## Asking
 
 1. If the prompt already carries a `<rema-context>` block, answer from it first.
-2. Otherwise, or when those passages do not answer it, call the `ask` tool of the `rema` MCP server if Rema's install
-   added one, with the request in your own words and the project folder. If that tool is not there, run from the
-   project folder:
+2. Otherwise, or when those passages do not answer it, run from the project folder:
 
    ```sh
    ~/.rema/bin/rema ask "<the request, in your own words>"
