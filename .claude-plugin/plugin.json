@@ -1,10 +1,9 @@
 {
   "name": "rema",
-  "version": "0.2.0",
-  "description": "Answers from what your team already wrote (issues, review threads, docs, notes), each passage with its source, through Rema's MCP server at askrema.com.",
+  "version": "0.2.1",
+  "description": "Answers from what your team already wrote (issues, review threads, docs, notes), each passage with its source, through Rema's hosted MCP server.",
   "author": {
     "name": "Rema",
-    "email": "support@askrema.com",
     "url": "https://askrema.com"
   },
   "homepage": "https://askrema.com",

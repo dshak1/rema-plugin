@@ -5,18 +5,13 @@ link or file path and who shared it.
 
 ## What you need
 
-An askrema.com account on a team. Your team's sources reach Rema when someone shares them with `rema team push`
-(Rema from https://askrema.com/install). Until then the plugin answers that the team has no shared sources.
+A Rema account on a team. Your team's sources reach Rema when someone on the team shares them. Until then the plugin
+answers that the team has no shared sources.
 
-## Install
+## Getting started
 
-In Claude Code:
-
-```
-/plugin install rema --marketplace dshak1/rema-plugin
-```
-
-The first question asks you to sign in to askrema.com in your browser. Claude Code keeps the sign-in.
+Add Rema from the Claude plugin directory. The first question asks you to sign in to Rema in your browser. Claude Code
+keeps the sign-in.
 
 ## Try it
 
@@ -38,8 +33,8 @@ read. See https://askrema.com/privacy.
 
 ## Troubleshooting
 
-- Claude has no `rema` tools: run `/mcp` and sign in to `rema`.
-- "The team has no shared sources": run `rema team push` in a project with a Rema store, or ask a teammate to.
+- Claude has no `rema` tools: open the MCP panel in Claude Code and sign in to `rema`.
+- "The team has no shared sources": nobody on the team has shared sources with Rema yet.
 - "The team store is switched off or unreachable": the server could not read the store. Nothing was searched.
 
 Help: support@askrema.com
