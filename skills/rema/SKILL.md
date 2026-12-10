@@ -7,7 +7,7 @@ description: Ask Rema what this team's own recorded sources say. Use when the us
 
 Rema holds what this user's team already wrote (issues, review threads, docs, notes) and chose to share with the team.
 This plugin reaches it through one MCP server, `rema`, with three read-only tools. Use only these tools for Rema.
-Never run shell commands, open files or call anything else on Rema's behalf.
+Never open files or call anything else on Rema's behalf.
 
 | Tool | Use it for |
 |---|---|
@@ -29,8 +29,8 @@ Never run shell commands, open files or call anything else on Rema's behalf.
 
 ## When the tools are not there or refuse
 
-- No `rema` tools available, or the server asks to sign in: tell the user in one line to connect Rema (sign in with
-  their askrema account when the host prompts) and stop.
+- No `rema` tools available, or the server asks to sign in: tell the user in one line to connect Rema (sign in to
+  Rema when the host prompts) and stop.
 - A tool answers that the team has no shared sources: tell the user their notes stay on their machine until someone
-  shares them with `rema team push` (Rema from https://askrema.com/install).
+  on the team shares them with Rema.
 - A tool answers that the team store is switched off or unreachable: say so in one line. It is not the same as no match.
