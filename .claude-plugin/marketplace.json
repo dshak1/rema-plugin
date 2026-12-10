@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "rema",
-      "source": "./",
+      "source": "./plugins/rema",
       "description": "What your team already wrote, cited, inside Claude Code"
     }
   ]
