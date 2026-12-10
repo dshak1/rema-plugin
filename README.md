@@ -1,12 +1,12 @@
 # Rema for Claude Code
 
 Rema answers from what your team already wrote: issues, review threads, docs and notes. Every passage comes with its
-link or file path. The stores it answers from are built on your machine and stay there.
+link or file path and who shared it.
 
 ## What you need
 
-Rema itself, installed from https://askrema.com/install (macOS or Linux, or Windows through WSL), and a sign-in with an
-approved email. Without it, this plugin does nothing.
+An askrema.com account on a team. Your team's sources reach Rema when someone shares them with `rema team push`
+(Rema from https://askrema.com/install). Until then the plugin answers that the team has no shared sources.
 
 ## Install
 
@@ -16,41 +16,30 @@ In Claude Code:
 /plugin install rema --marketplace dshak1/rema-plugin
 ```
 
+The first question asks you to sign in to askrema.com in your browser. Claude Code keeps the sign-in.
+
 ## Try it
 
 - "Why do we pin torch to the pytorch index?"
 - "What does the team know about the retry limit on this queue?"
-- "Index this project", then ask about a decision in its docs.
 
 ## What it runs
 
-One skill, `rema`. It tells Claude how to ask your Rema install (`~/.rema/bin/rema`, run with Claude Code's own shell
-tool, so you see and approve each command), how to cite what comes back, and how to say when the team's sources do
-not cover a question. The plugin itself has no hooks and no scripts.
+One skill, `rema`, and one MCP server, `rema`, at https://askrema.com/api/mcp. The server has three read-only tools:
+`ask`, `search` and `why`. The skill tells Claude to use only these tools, how to cite what comes back, and how to say
+when the team's sources do not cover a question. The plugin has no hooks and no scripts, and runs nothing on your
+machine.
 
 ## What it sends
 
-Answering sends nothing: the lookup works on this machine. The passages become part of your
-conversation with Claude.
-
-Rema itself talks to askrema.com for the sign-in only:
-
-- Signed out, asking Rema for the first time opens askrema.com in your browser so you can sign in with your email.
-- Signed in, Rema sends your sign-in token about once a day to check that it is still good. On the waitlist, it asks
-  about once a day whether your access has opened.
-
-In a project with docs and no store, Rema's prompt hook has Claude ask you once whether to index that project. Nothing is indexed
-until you say yes.
-
-On this machine, in `~/.rema`, Rema keeps your email and sign-in token, the time, folder and result of the hook's last
-run, the list of stores it may read, and a log of which passages it handed over. The log holds hashes and ids, never
-your prompt and never a passage. See https://askrema.com/privacy.
+Each question goes to askrema.com with your sign-in token. The server searches only the passages your team shared
+and returns them with their sources; they become part of your conversation with Claude. Nothing on your machine is
+read. See https://askrema.com/privacy.
 
 ## Troubleshooting
 
-- Nothing happens: run `~/.rema/bin/askrema doctor`. It is read-only and names the fix.
-- The skill says Rema is not installed: install it from https://askrema.com/install.
-- The skill is listed twice: your Rema install added its own copy. They say the same.
-- `askrema off` turns Rema's prompt hook off; the skill still answers when you ask.
+- Claude has no `rema` tools: run `/mcp` and sign in to `rema`.
+- "The team has no shared sources": run `rema team push` in a project with a Rema store, or ask a teammate to.
+- "The team store is switched off or unreachable": the server could not read the store. Nothing was searched.
 
 Help: support@askrema.com
