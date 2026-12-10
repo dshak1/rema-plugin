@@ -13,7 +13,7 @@ Never run shell commands, open files or call anything else on Rema's behalf.
 |---|---|
 | `ask` | a question in the user's words: returns the team's passages that bear on it, each with its link or path |
 | `search` | a short query (a setting, function name, error text): ranked passages with source, date and who shared them |
-| `why` | a file or line plus a question: the recorded decisions and threads that touched it |
+| `why` | a file or line plus a question: the recorded sessions that touched it. Sessions are not shared to the team yet, so today it says so; use `ask` or `search` for the decision |
 
 ## Asking
 
@@ -31,5 +31,6 @@ Never run shell commands, open files or call anything else on Rema's behalf.
 
 - No `rema` tools available, or the server asks to sign in: tell the user in one line to connect Rema (sign in with
   their askrema account when the host prompts) and stop.
-- A tool answers that the team has no shared sources: tell the user their notes stay on their machine until they share
-  them with the team from the Rema app, and point to https://askrema.com/install.
+- A tool answers that the team has no shared sources: tell the user their notes stay on their machine until someone
+  shares them with `rema team push` (Rema from https://askrema.com/install).
+- A tool answers that the team store is switched off or unreachable: say so in one line. It is not the same as no match.
