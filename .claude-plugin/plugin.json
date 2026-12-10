@@ -1,12 +1,13 @@
 {
   "name": "rema",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Answers from what your team already wrote (issues, review threads, docs, notes), each passage with its source, through Rema's hosted MCP server.",
   "author": {
     "name": "Rema",
     "url": "https://askrema.com"
   },
   "homepage": "https://askrema.com",
+  "privacyPolicyUrl": "https://askrema.com/privacy",
   "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "team knowledge",
