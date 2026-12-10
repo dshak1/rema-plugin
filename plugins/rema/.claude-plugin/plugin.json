@@ -8,6 +8,8 @@
   },
   "homepage": "https://askrema.com",
   "privacyPolicyUrl": "https://askrema.com/privacy",
+  "termsOfServiceUrl": "https://askrema.com/terms",
+  "supportUrl": "https://github.com/dshak1/rema-plugin/issues",
   "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "team knowledge",
