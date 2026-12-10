@@ -22,7 +22,7 @@ jobs:
           const skill = readFileSync(new URL("./skills/rema/SKILL.md", import.meta.url), "utf8")
           const readme = readFileSync(new URL("./README.md", import.meta.url), "utf8")
 
-          test("manifest declares one http MCP server at askrema.com", () => {
+          test("manifest declares one hosted http MCP server", () => {
             assert.deepEqual(Object.keys(manifest.mcpServers), ["rema"])
             assert.deepEqual(manifest.mcpServers.rema, { type: "http", url: manifest.homepage + "/api/mcp" })
             assert.match(manifest.version, /^\d+\.\d+\.\d+$/)
