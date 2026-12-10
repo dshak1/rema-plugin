@@ -1,6 +1,6 @@
 {
   "name": "rema",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Answers from what your team already wrote (issues, review threads, docs, notes), each passage with its source, through Rema's hosted MCP server.",
   "author": {
     "name": "Rema",
